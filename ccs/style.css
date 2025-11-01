@@ -1,0 +1,122 @@
+body{
+    background-color: rgb(184, 228, 215);
+}
+@media only screen and (max-width: 600px) {
+  body {
+    background-color: rgb(75, 139, 160);
+  }
+
+}
+.container{
+    margin: 30px auto;
+    max-width: 2000px;
+    height: 100px auto;
+    padding: 20px;
+    background-color: rgb(104, 214, 127);
+    border: 5px solid rgb(2, 61, 69);
+    display: flex;
+    flex-direction:row ;
+    flex-wrap: wrap;
+    justify-content: start;
+    align-content: center;
+    transition-duration: 1s;
+     transition-property: background-color, blue;
+    transition-duration: 1s, 5s;
+   
+}
+.container:hover {
+    background: rgb(214, 124, 20);
+    box-shadow: 0 4px 10px rgb(184, 94, 94);
+    top: 3px;
+}
+.item{
+background-color: rgb(57, 220, 220);
+color: white;
+width: 150px;
+ /* height: 100px;*/
+
+margin: 5px;
+font-weight: bold;
+font-size: 2em;
+text-align: center;
+align-items: center;
+}
+.item1 { transition-timing-function: ease; }
+.item2 { transition-timing-function: ease-in; }
+.item3 { transition-timing-function: ease-out; }
+.item4 { transition-timing-function: ease-in-out; }
+  .item a:hover {
+  color: #ff0000; /* 这里可以替换为你想要的颜色，比如红色、蓝色等 */
+}
+.item5 img {
+  max-width: 100%;  /* 图片最大宽度不超过父容器（.item5）的宽度 */
+  max-height: 100%; /* 图片最大高度不超过父容器（.item5）的高度 */
+     /* 可选：让图片默认占满父容器宽度（根据需要决定是否保留） */
+  height: auto;     /* 保持图片原始宽高比，避免变形 */
+  display: block;   /* 去除图片底部默认空白缝隙（如果存在） */
+}
+
+@media only screen and (max-width: 600px) {
+  .container {background: red;}
+  /* 移除 .item5 {width: 20;} 这行错误代码 */
+}
+
+/* 其他媒体查询保持不变 */
+@media only screen and (min-width: 600px) {
+  .container {background: green;}
+}
+
+@media only screen and (min-width: 768px) {
+  .container {background: blue;}
+} 
+
+@media only screen and (min-width: 992px) {
+  .container {background: orange;}
+} 
+
+@media only screen and (min-width: 1200px) {
+  .container {background: pink;}
+}
+
+
+.rotate-x {
+    animation: spinX 4s infinite linear;
+}
+
+.rotate-y {
+    animation: spinY 4s infinite linear;
+}
+
+
+@keyframes spinX {
+    from {
+        transform: rotate(0);
+    }
+
+    to {
+        transform: rotate(30deg);
+    }
+}
+
+@keyframes spinY {
+    from {
+        transform: rotate(0);
+    }
+
+    to {
+        transform: rotate(30deg);
+    }
+}
+.wrap{
+background-color: rgb(57, 220, 220);
+color: white;
+width: 150px;
+ /* height: 100px;*/
+
+margin: 5px;
+font-weight: bold;
+font-size: 2em;
+text-align: right;
+align-items: right;
+}
+

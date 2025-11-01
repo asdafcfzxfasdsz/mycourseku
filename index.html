@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home</title>
+  <link rel="stylesheet" href="ccs/style.css">
+  <style>
+    /* 添加一些基本样式让页面更美观 
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 20px;
+      line-height: 1.6;
+    }
+    nav ul {
+      list-style-type: none;
+      padding: 0;
+      background-color: #f1f1f1;
+      overflow: hidden;
+    }
+    nav li {
+      float: left;
+    }
+    nav li a {
+      display: block;
+      padding: 14px 16px;
+      text-decoration: none;
+      color: #333;
+    }
+    nav li a:hover {
+      background-color: #ddd;
+    }*/
+    h1 {
+      text-align: center;
+      margin: 30px 0;
+      color: #2c3e50;
+    }
+    .video-container {
+      text-align: center;
+      margin: 30px 0;
+    }
+    video {
+      max-width: 100%;
+      height: auto;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+  </style>
+</head>
+<body>
+    <div class="container">
+  <div class="item item1"><a href="index.html">Home</a></div>
+  <div class="item item2"><a href="Project.html">Project</a></div>
+  <div class="item item3"><a href="contact.html">Contact</a></div>
+  <div class="item item4"><a href="about.html">About</a></div>
+</div>
+  <div id="wrap" class="wrap">
+    <div class="cube rotate-x rotate-y">
+        <span class="face front">I Always</span>
+        <span class="face back">Believe</span>
+        <span class="face top">Everyone</span>
+        <span class="face bottom">Can</span>
+        <span class="face left">Be</span>
+        <span class="face right">Anything</span>
+    </div>
+</div>
+
+  <h1>Welcome To My Portfolio Page</h1>
+  
+  <!-- 添加视频部分 -->
+  <div class="video-container">
+    <video width="800" height="450" controls>
+      <source src="videos/video_introduce.mp4" type="video/mp4">
+      您的浏览器不支持HTML5视频播放，请升级浏览器或尝试使用其他浏览器。
+    </video>
+  </div>
+  
+</body>
+</html>

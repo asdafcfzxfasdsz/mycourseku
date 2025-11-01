@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contract</title>
+   <link rel="stylesheet" href="ccs/style.css">
+  <style>
+/*  添加一些基本样式让页面更美观 */
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 20px;
+      line-height: 1.6;
+    }
+    nav ul {
+      list-style-type: none;
+      padding: 0;
+      background-color: #f1f1f1;
+      overflow: hidden;
+    }
+    nav li {
+      float: left;
+    }
+    nav li a {
+      display: block;
+      padding: 14px 16px;
+      text-decoration: none;
+      color: #333;
+    }
+    nav li a:hover {
+      background-color: #ddd;
+    }
+    h1 {
+      text-align: center;
+      margin: 30px 0;
+      color: #2c3e50;
+    }
+     .container {
+            display: flex;
+            align-items: center; /* 垂直居中 */
+            justify-content: space-between; /* 使元素分别靠左右两侧 */
+            gap: 20px; /* 设置图片和表单之间的间距 */
+            margin: 30px 0;
+        }
+        
+        /* 表单样式调整 */
+        form {
+            flex: 1; /* 表单占据剩余空间 */
+            max-width: 500px; /* 限制表单最大宽度 */
+        }
+        
+        /* 图片样式调整 */
+        .container img {
+            margin-left: auto; /* 图片靠右 */
+        }
+        
+        /* 表单元素样式微调 */
+        label {
+            display: block;
+            margin-bottom: 5px;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 15px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+        }
+        button {
+            padding: 10px 20px;
+            margin-right: 10px;
+            background-color: #2c3e50;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #34495e;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+  <div class="item item1"><a href="index.html">Home</a></div>
+  <div class="item item2"><a href="Project.html">Project</a></div>
+  <div class="item item3"><a href="contact.html">Contact</a></div>
+  <div class="item item4"><a href="about.html">About</a></div>
+</div>
+
+<div id="wrap" class="wrap">
+    <div class="cube rotate-x rotate-y">
+        <span class="face front">I Always</span>
+        <span class="face back">Believe</span>
+        <span class="face top">Everyone</span>
+        <span class="face bottom">Can</span>
+        <span class="face left">Be</span>
+        <span class="face right">Anything</span>
+    </div>
+</div>
+
+
+
+<h1>If You Want To Contact Me</h1>
+<div class="container">
+        <form action="#" method="POST" enctype="multipart/form-data">
+            <label for="username">username:</label>
+            <input type="text" id="username" name="username" placeholder="write your name here" required>
+            
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email">
+            
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" rows="4" cols="30"></textarea>
+            
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+        </form>
+        
+       <div class="item5">  <img src="img/certificate.png" alt="Screenshots of the website" width="500"></div>
+    </div>
+</body>
+</html>

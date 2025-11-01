@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About</title>
+     <link rel="stylesheet" href="ccs/style.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        nav ul {
+            list-style-type: none;
+            padding: 0;
+            background-color: #f1f1f1;
+            overflow: hidden;
+        }
+        nav li {
+            float: left;
+        }
+        nav li a {
+            display: block;
+            padding: 14px 16px;
+            text-decoration: none;
+            color: #333;
+        }
+        nav li a:hover {
+            background-color: #ddd;
+        }
+        h1 {
+            text-align: center;
+            margin: 30px 0;
+            color: #2c3e50;
+        }
+        /* 表格样式 */
+        table {
+            width: 60%;
+            border-collapse: collapse;
+            margin: 20px auto;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #4CAF50; /* 表头绿色 */
+            color: white;
+            font-weight: bold;
+            text-align: center;
+        }
+        /* 斑马纹交替行 */
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        /* 行悬停效果 */
+        tr:hover {
+            background-color: #f1f1f1;
+            transition: background-color 0.3s ease;
+        }
+        .score-table-caption {
+            caption-side: top;
+            font-size: 1.1em;
+            font-weight: bold;
+            margin-bottom: 10px;
+            color: #2c3e50;
+        }
+        /* 成绩分数颜色样式 */
+        .score-excellent {
+            background-color: #d4edda; /* 浅绿色 */
+            color: #155724;
+            font-weight: bold;
+        }
+        .score-good {
+            background-color: #fff3cd; /* 浅黄色 */
+            color: #856404;
+        }
+        .score-average {
+            background-color: #ffeaa7; /* 更明显的琥珀色 */
+            color: #8a6900;
+        }
+        .score-cell {
+            text-align: center;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+   <div class="container">
+ <div class="item item1"><a href="index.html">Home</a></div>
+  <div class="item item2"><a href="Project.html">Project</a></div>
+  <div class="item item3"><a href="contact.html">Contact</a></div>
+  <div class="item item4"><a href="about.html">About</a></div>
+</div>
+    <h1>You Can Get More Information</h1>
+    <div>
+        <h3>If you want know more about my works, please download the introduction of that</h3>
+    </div>
+
+    <!-- 添加的成绩表格 -->
+    <table>
+        <caption class="score-table-caption">My Academic Grades</caption>
+        <tr>
+            <th>Subject</th>
+            <th>Score</th>
+        </tr>
+        <tr>
+            <td>Mathematics</td>
+            <td class="score-cell score-excellent">95</td>
+        </tr>
+        <tr>
+            <td>English</td>
+            <td class="score-cell score-excellent">92</td>
+        </tr>
+        <tr>
+            <td>Science</td>
+            <td class="score-cell score-good">87</td>
+        </tr>
+        <tr>
+            <td>History</td>
+            <td class="score-cell score-average">85</td>
+        </tr>
+        <tr>
+            <td>Computer Science</td>
+            <td class="score-cell score-excellent">95</td>
+        </tr>
+    </table>
+
+<div id="wrap" class="wrap">
+    <div class="cube rotate-x rotate-y">
+        <span class="face front">I Always</span>
+        <span class="face back">Believe</span>
+        <span class="face top">Everyone</span>
+        <span class="face bottom">Can</span>
+        <span class="face left">Be</span>
+        <span class="face right">Anything</span>
+    </div>
+</div>
+
+
+    <a href="files/introduce.pdf" download>download the introduce</a>
+
+    <script>
+        // 页面加载完成后自动为成绩单元格着色
+        document.addEventListener('DOMContentLoaded', function() {
+            const scoreCells = document.querySelectorAll('.score-cell');
+            
+            scoreCells.forEach(cell => {
+                const score = parseInt(cell.textContent);
+                
+                // 移除现有的成绩样式
+                cell.classList.remove('score-excellent', 'score-good', 'score-average');
+                
+                // 根据分数添加相应的样式
+                if (score >= 90) {
+                    cell.classList.add('score-excellent');
+                } else if (score >= 80) {
+                    cell.classList.add('score-good');
+                } else {
+                    cell.classList.add('score-average');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
